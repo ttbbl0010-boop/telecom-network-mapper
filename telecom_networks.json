@@ -8,7 +8,7 @@
     },
     "classification_method": "دمج نص تسجيل RIR (netname/descr/status) مع أنماط PTR (Reverse DNS، وضع RDNS_MODE=only_if_unclear). تصنيف تخميني وليس مضمونًا 100%، راجع عيّنة يدويًا قبل الاعتماد الكامل عليه.",
     "generated_at": "2026-07-14T07:00:05.778184+00:00",
-    "updated_at": "2026-11-29T15:26:15.836346+00:00"
+    "updated_at": "2026-11-29T23:45:36.086016+00:00"
   },
   "regions": {
     "Southeast Asia": {
